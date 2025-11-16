@@ -1,0 +1,27 @@
+lesson_planner_task:
+  description: >
+    Generate a detailed lesson plan from the notes.
+  expected_output: >
+    A lesson plan with objectives, key topics, activities, and materials.
+  agent: lesson_planner
+  inputs:
+    - notes
+
+quiz_generator_task:
+  description: >
+    Generate a quiz (multiple-choice or short-answer) from the notes.
+  expected_output: >
+    A list of 5-10 quiz questions with answers.
+  agent: quiz_generator
+  inputs:
+    - notes
+
+teaching_coach_task:
+  description: >
+    Provide teaching tips and strategies based on the notes.    
+  expected_output: >
+    A set of actionable teaching tips and strategies.     
+  agent: teaching_coach
+  inputs:
+    - notes
+    
